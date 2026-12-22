@@ -1,0 +1,10 @@
+--- !tapi-tbd-v3
+archs: [ arm64 ]
+platform: macosx
+install-name: '/System/Library/Frameworks/Foundation.framework/Versions/C/Foundation'
+exports:
+  - archs: [ arm64 ]
+    objc-classes: [ NSBundle, NSData, NSNotificationCenter, NSPropertyListSerialization,
+                    NSRunLoop, NSString, NSTimer ]
+    symbols: [ _NSRunLoopCommonModes ]
+...

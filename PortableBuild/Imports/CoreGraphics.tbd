@@ -1,0 +1,12 @@
+--- !tapi-tbd-v3
+archs: [ arm64 ]
+platform: macosx
+install-name: '/System/Library/Frameworks/CoreGraphics.framework/Versions/A/CoreGraphics'
+exports:
+  - archs: [ arm64 ]
+    symbols: [ _CGBitmapContextCreate, _CGBitmapContextGetBytesPerRow, _CGBitmapContextGetData,
+               _CGBitmapContextGetHeight, _CGBitmapContextGetWidth, _CGColorSpaceCreateDeviceRGB,
+               _CGColorSpaceRelease, _CGContextDrawImage, _CGContextRelease, _CGContextSetBlendMode,
+               _CGContextSetInterpolationQuality, _CGContextSetShouldAntialias, _CGImageGetHeight,
+               _CGImageGetWidth ]
+...

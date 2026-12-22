@@ -1,0 +1,14 @@
+.  transparent
+o  573021
+r  793A23
+s  A15128
+t  C37639
+a  E39A51
+h  F8BC73
+v  E5BC87
+c  FFE2B2
+w  FFF5DC
+b  432217
+k  211719
+g  72605B
+f  FFFDF7

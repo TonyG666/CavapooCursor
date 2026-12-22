@@ -1,0 +1,9 @@
+--- !tapi-tbd-v3
+archs: [ arm64 ]
+platform: macosx
+install-name: '/usr/lib/libSystem.B.dylib'
+exports:
+  - archs: [ arm64 ]
+    symbols: [ dyld_stub_binder, ___stack_chk_fail, ___stack_chk_guard, __Unwind_Resume,
+               __NSConcreteStackBlock, _free, _posix_memalign, _memcpy, _memset, _bzero ]
+...

@@ -1,0 +1,14 @@
+--- !tapi-tbd-v3
+archs: [ arm64 ]
+platform: macosx
+install-name: '/System/Library/Frameworks/AppKit.framework/Versions/C/AppKit'
+exports:
+  - archs: [ arm64 ]
+    objc-classes: [ NSApplication, NSBitmapImageRep, NSColor, NSCursor, NSEvent,
+                    NSGraphicsContext, NSImage, NSMenu, NSMenuItem, NSPanel,
+                    NSRunningApplication, NSScreen, NSStatusBar, NSView, NSWorkspace ]
+    symbols: [ _NSApplicationDidChangeScreenParametersNotification,
+               _NSWorkspaceAccessibilityDisplayOptionsDidChangeNotification,
+               _NSWorkspaceActiveSpaceDidChangeNotification, _NSWorkspaceDidActivateApplicationNotification,
+               _NSWorkspaceDidWakeNotification, _NSWorkspaceScreensDidWakeNotification ]
+...
